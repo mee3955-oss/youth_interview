@@ -1,0 +1,10 @@
+{
+  "name": "청소년지도사 면접 기출 50선 자료실",
+  "description": "청소년지도사 면접 대비 엄선 기출 50문항, 30초 두괄식 모범답안, 최신 개정사항 및 영역별 일괄 다운로드 도구",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
